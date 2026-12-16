@@ -1,6 +1,6 @@
 // EasyPDF instalado como app: guarda a página neste aparelho para abrir logo e sem internet.
 // VERSAO é trocada pelo construir-web.mjs; mudar de versão faz o aparelho buscar a nova.
-const VERSAO = "2026-12-16 08:35";
+const VERSAO = "2026-12-16 11:24";
 const CACHE = `easypdf-${VERSAO}`;
 const FICHEIROS = ["./", "./manifest.webmanifest", "./icone-192.png", "./icone-512.png", "./ocr-dados.js"];
 
